@@ -1,0 +1,23 @@
+
+# Java / Spring Boot
+backend/target/
+backend/build/
+backend/.settings/
+backend/.classpath
+backend/.project
+
+# React
+frontend/node_modules/
+frontend/dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
